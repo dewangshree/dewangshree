@@ -62,38 +62,6 @@ class Shreyas:
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🔍 Quick-Commerce RCA Agent | 🌐 Personal Portfolio Platform |
-|:---:|:---:|
-| AI agent that investigates delivery SLA breaches across 233 stores · LangGraph + hybrid RAG + MCP server · 310 tests | React 19 + ASP.NET Core (Clean Architecture) with Jenkins CI/CD, SonarQube & Docker deploys |
-| ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) |
-| [🔗 GitHub](https://github.com/dewangshree/quick-commerce-rca-agent) · [🚀 Live Demo](https://qc-ops-intelligence-6bok.onrender.com) | [🔗 Live Site](https://shreyasportfolio.hopto.org) |
-
-| 💳 SubsPro: Subscription Management | 🤖 EngineeringTeam Crew |
-|:---:|:---:|
-| Full-stack subscription platform with customer portal, admin analytics, JWT auth & PDF invoices | Multi-agent AI crew that designs, codes & tests software modules from a single prompt |
-| ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | ![CrewAI](https://img.shields.io/badge/CrewAI-FF6B6B?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square) |
-| [🔗 GitHub](https://github.com/dewangshree/Lumen_Quest) · [🚀 Live Demo](https://dewangshree.github.io/Lumen_Quest/) | [🚀 Live Demo](https://engineering-team.onrender.com) |
-
-| 🗂️ TaskFlow Employee Management | 🔖 Smart Bookmark App |
-|:---:|:---:|
-| Role-based employee, task & leave management on Azure with GitHub Actions CI/CD | Secure real-time bookmark manager with Google OAuth & Postgres RLS |
-| ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core%20MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) | ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel) |
-| [🚀 Live Demo](https://taskflow-shreyas-svd2026-c9bbcsezbmbjbvbu.centralindia-01.azurewebsites.net/Account/Login) | [🔗 GitHub](https://github.com/dewangshree/Smart_Bookmark_App) |
-
-| 🔗 URL Shortener API |
-|:---:|
-| AI-powered URL shortener with security filters |
-| ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai) ![SQLite](https://img.shields.io/badge/SQLite-07405e?style=flat-square&logo=sqlite) |
-| [🚀 Live Demo](https://ai-url-shortner-ly68.onrender.com) |
-
-</div>
-
----
-
 ## 💻 Tech Stack
 
 ### 🐍 Languages
