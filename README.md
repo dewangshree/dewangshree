@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=700&lines=SDE+Intern+%40+B2A+Technologies+%F0%9F%92%BC;Shipping+.NET+%2B+React+features+daily+%E2%9A%A1;Building+AI+agents+with+LangGraph+%26+RAG+%F0%9F%A4%96;Docker+%2B+Jenkins+%2B+CI%2FCD+%F0%9F%94%81;Open+to+Full-Stack+%26+AI+roles+%F0%9F%8C%9F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=700&lines=Software+Engineer+%40+B2A+Technologies+%F0%9F%92%BC;Shipping+.NET+%2B+React+features+daily+%E2%9A%A1;Building+AI+agents+with+LangGraph+%26+RAG+%F0%9F%A4%96;Docker+%2B+Jenkins+%2B+CI%2FCD+%F0%9F%94%81;Open+to+Full-Stack+%26+AI+roles+%F0%9F%8C%9F)](https://git.io/typing-svg)
 
 <br/>
 
@@ -11,25 +11,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/dewangshree?style=for-the-badge&color=00D9FF&labelColor=1a1a2e&label=TOTAL+STARS)](https://github.com/dewangshree?tab=repositories)
 
 </div>
-
----
-
-## 💫 About Me
-
-```python
-class Shreyas:
-    name        = "Shreyas Dewangswami"
-    role        = "Software Development Engineer Intern @ B2A Technologies"
-    education   = "B.E. Information Science, M. S. Ramaiah Institute of Technology (2026)"
-    location    = "Bengaluru, India 🇮🇳"
-    languages   = ["C#", "Python", "TypeScript", "JavaScript", "SQL"]
-    daily_stack = [".NET", "React", "PostgreSQL", "EF Core", "Dapper", "Docker", "Jenkins"]
-    side_quests = ["AI Agents", "LangGraph", "RAG", "MCP Servers"]
-    current     = "Building full-stack products & AI systems that actually ship 🚀"
-    open_to     = "Full-Stack, .NET, Data & AI Engineering roles (remote / onsite)"
-    ask_me      = ["ASP.NET Core", "React", "CI/CD", "AI Agents"]
-    email       = "shreyasdewangswami17@gmail.com"
-```
 
 ---
 
