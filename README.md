@@ -32,7 +32,7 @@
 
 <div align="center">
 
-<img height="170" src="https://dewangshree-readme-stats.vercel.app/api?username=dewangshree&show_icons=true&show=prs_merged,prs_merged_percentage&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=14400" alt="GitHub Stats"/>
+<img height="170" src="https://dewangshree-readme-stats.vercel.app/api?username=dewangshree&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&show=prs_merged,prs_merged_percentage&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=14400" alt="GitHub Stats"/>
 <img height="170" src="https://dewangshree-readme-stats.vercel.app/api/top-langs/?username=dewangshree&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/>
