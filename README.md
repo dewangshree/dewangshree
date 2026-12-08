@@ -51,8 +51,8 @@ class Shreyas:
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=dewangshree&show_icons=true&theme=tokyonight&hide_border=true&hide=prs,issues,contribs&rank_icon=github&bg_color=1a1a2e&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dewangshree&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1a1a2e&title_color=00D9FF&text_color=c9d1d9" alt="Top Languages"/>
+<img height="170" src="https://dewangshree-readme-stats.vercel.app/api?username=dewangshree&show_icons=true&show=prs_merged,prs_merged_percentage&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=14400" alt="GitHub Stats"/>
+<img height="170" src="https://dewangshree-readme-stats.vercel.app/api/top-langs/?username=dewangshree&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/>
 
